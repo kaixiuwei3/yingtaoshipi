@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kaixiuwei3.github.io/yingtaoshipi/sitemap.xml
